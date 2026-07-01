@@ -68,7 +68,7 @@ function PillarCard({
     <motion.div
       ref={ref}
       style={prefersReducedMotion ? {} : { y, opacity }}
-      className="flex flex-col bg-[var(--background)] rounded-2xl p-8 border border-black/5 shadow-sm hover:shadow-lg transition-shadow duration-300 h-full"
+      className="flex flex-col bg-[var(--background)] rounded-2xl p-6 md:p-8 border border-black/5 shadow-sm hover:shadow-lg transition-shadow duration-300 h-full"
     >
       <div className={`w-12 h-12 rounded-xl ${pillar.iconBg} flex items-center justify-center mb-5`}>
         <Icon className={`w-6 h-6 ${pillar.iconColor}`} />
@@ -96,9 +96,9 @@ function PillarCard({
 // ─── Section ───────────────────────────────────────────────────────────────────
 export default function Pillars() {
   return (
-    <section className="py-32 md:py-44 px-4 sm:px-6 lg:px-8 bg-white">
+    <section className="py-20 md:py-44 px-4 sm:px-6 lg:px-8 bg-white">
       <div className="max-w-[1200px] mx-auto">
-        <FadeUp className="text-center mb-20" delay={0.1}>
+        <FadeUp className="text-center mb-12 md:mb-20" delay={0.1}>
           <p className="text-xs font-bold tracking-widest text-[var(--foreground)]/40 uppercase mb-3">
             What We Offer
           </p>

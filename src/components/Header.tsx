@@ -77,7 +77,7 @@ export default function Header() {
               Partner with us
             </Link>
             <button
-              className="md:hidden p-2 text-[var(--foreground)] outline-none focus-visible:ring-2 focus-visible:ring-[var(--primary)] rounded-md"
+              className="md:hidden p-3 text-[var(--foreground)] outline-none focus-visible:ring-2 focus-visible:ring-[var(--primary)] rounded-md"
               onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
               aria-label="Toggle menu"
             >

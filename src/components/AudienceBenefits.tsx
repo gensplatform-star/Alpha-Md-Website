@@ -62,9 +62,9 @@ export default function AudienceBenefits() {
       <SectionReveal
         variant="slideLeft"
         as="section"
-        className="py-32 md:py-44 px-4 sm:px-6 lg:px-8 bg-teal-50/50"
+        className="py-20 md:py-44 px-4 sm:px-6 lg:px-8 bg-teal-50/50"
       >
-        <div id="patients" className="max-w-[1200px] mx-auto grid grid-cols-1 lg:grid-cols-2 gap-20 items-center scroll-mt-24">
+        <div id="patients" className="max-w-[1200px] mx-auto grid grid-cols-1 lg:grid-cols-2 gap-10 lg:gap-20 items-center scroll-mt-24">
           <FadeUp delay={0.1} className="flex flex-col">
             <span className="inline-block text-xs font-bold tracking-widest text-[var(--primary)] uppercase mb-4 bg-teal-100 px-3 py-1 rounded-full w-fit">
               For Patients
@@ -106,9 +106,9 @@ export default function AudienceBenefits() {
       <SectionReveal
         variant="slideRight"
         as="section"
-        className="py-32 md:py-44 px-4 sm:px-6 lg:px-8 bg-white"
+        className="py-20 md:py-44 px-4 sm:px-6 lg:px-8 bg-white"
       >
-        <div id="clinicians" className="max-w-[1200px] mx-auto grid grid-cols-1 lg:grid-cols-2 gap-20 items-center scroll-mt-24">
+        <div id="clinicians" className="max-w-[1200px] mx-auto grid grid-cols-1 lg:grid-cols-2 gap-10 lg:gap-20 items-center scroll-mt-24">
           <ParallaxImage
             src="/clinical_dashboard_ui.png"
             alt="ARHA clinical workflow dashboard showing patient queue, appointment status, and analytics"
@@ -150,9 +150,9 @@ export default function AudienceBenefits() {
       <SectionReveal
         variant="scaleUp"
         as="section"
-        className="py-32 md:py-44 px-4 sm:px-6 lg:px-8 bg-[var(--primary)]"
+        className="py-20 md:py-44 px-4 sm:px-6 lg:px-8 bg-[var(--primary)]"
       >
-        <div id="partners" className="max-w-[1200px] mx-auto grid grid-cols-1 lg:grid-cols-2 gap-20 items-center scroll-mt-24">
+        <div id="partners" className="max-w-[1200px] mx-auto grid grid-cols-1 lg:grid-cols-2 gap-10 lg:gap-20 items-center scroll-mt-24">
           <FadeUp delay={0.1} className="flex flex-col">
             <span className="inline-block text-xs font-bold tracking-widest text-teal-200 uppercase mb-4 bg-white/10 px-3 py-1 rounded-full w-fit">
               For Industry Partners

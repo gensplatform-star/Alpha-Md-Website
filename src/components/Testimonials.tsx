@@ -83,9 +83,9 @@ function TestimonialCard({ t }: { t: (typeof TESTIMONIALS)[0] }) {
 // ─── Section ───────────────────────────────────────────────────────────────────
 export default function Testimonials() {
   return (
-    <section className="py-32 md:py-44 px-4 sm:px-6 lg:px-8 bg-[var(--background)]">
+    <section className="py-20 md:py-44 px-4 sm:px-6 lg:px-8 bg-[var(--background)]">
       <div className="max-w-[1200px] mx-auto">
-        <FadeUp className="text-center mb-20" delay={0.1}>
+        <FadeUp className="text-center mb-12 md:mb-20" delay={0.1}>
           <p className="text-xs font-bold tracking-widest text-[var(--foreground)]/60 uppercase mb-3">
             In Their Words
           </p>

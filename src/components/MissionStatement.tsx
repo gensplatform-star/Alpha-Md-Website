@@ -75,7 +75,7 @@ export default function MissionStatement() {
     // Tall container — scrolling through it drives the word reveal
     <div ref={containerRef} className="relative bg-[var(--primary)] h-[260vh]">
       {/* Sticky frame pins for the entire scroll distance of the container */}
-      <div className="sticky top-0 h-screen flex items-center justify-center px-4 sm:px-6 lg:px-8 overflow-x-hidden">
+      <div className="sticky top-0 h-dvh flex items-center justify-center px-4 sm:px-6 lg:px-8 overflow-x-hidden">
 
         {/* Thin scroll-progress bar at top of the sticky frame */}
         <motion.div

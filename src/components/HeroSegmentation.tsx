@@ -75,7 +75,7 @@ export default function HeroSegmentation() {
   return (
     <section
       ref={sectionRef}
-      className="relative pt-40 pb-28 md:pt-56 md:pb-40 px-4 sm:px-6 lg:px-8 overflow-hidden"
+      className="relative pt-28 pb-16 md:pt-56 md:pb-40 px-4 sm:px-6 lg:px-8 overflow-hidden"
     >
       {/* Blobs — move at slower parallax speed to create depth layers */}
       {!prefersReducedMotion && (
@@ -98,7 +98,7 @@ export default function HeroSegmentation() {
         style={prefersReducedMotion ? {} : { y: contentY, opacity: contentOpacity }}
       >
         {/* Headline */}
-        <div className="text-center max-w-3xl mx-auto mb-16">
+        <div className="text-center max-w-3xl mx-auto mb-8 md:mb-16">
           <motion.h1
             className="text-4xl md:text-5xl lg:text-[3.75rem] font-extrabold text-[var(--foreground)] tracking-tight leading-tight mb-6"
             initial={{ opacity: 0, y: 20 }}
@@ -128,7 +128,7 @@ export default function HeroSegmentation() {
                 <motion.a
                   href={`#${audience.id}`}
                   onClick={(e) => handleScroll(e, audience.id)}
-                  className={`group relative flex flex-col items-center text-center p-8 bg-white rounded-2xl border ${audience.border} shadow-sm transition-shadow duration-300 outline-none focus-visible:ring-4 focus-visible:ring-[var(--primary)]/40 cursor-pointer h-full`}
+                  className={`group relative flex flex-col items-center text-center p-5 sm:p-8 bg-white rounded-2xl border ${audience.border} shadow-sm transition-shadow duration-300 outline-none focus-visible:ring-4 focus-visible:ring-[var(--primary)]/40 cursor-pointer h-full`}
                   whileHover={prefersReducedMotion ? {} : {
                     scale: 1.025,
                     y: -6,

@@ -10,17 +10,17 @@ const CHAPTERS = [
   {
     num: "01",
     title: "It started in the field",
-    body: "Alpha MD began as advisors — working alongside pharmaceutical companies, biotech firms, and healthcare providers as they navigated regulatory complexity and patient-access challenges. We watched the same problems repeat everywhere we looked, and we saw them from the inside.",
+    body: "Alpha MD began as advisors, working alongside pharmaceutical companies, biotech firms, and healthcare providers as they navigated regulatory complexity and patient-access challenges. We watched the same problems repeat everywhere we looked, and we saw them from the inside.",
   },
   {
     num: "02",
     title: "The missing piece was data",
-    body: "Every challenge we encountered traced back to the same root: information that existed but couldn't be used. So we built research capabilities to uncover the patterns hiding in large datasets — and a data-driven approach became the bedrock of everything we do.",
+    body: "Every challenge we encountered traced back to the same root: information that existed but couldn't be used. So we built research capabilities to uncover the patterns hiding in large datasets, and a data-driven approach became the bedrock of everything we do.",
   },
   {
     num: "03",
     title: "Insight alone changes nothing",
-    body: "Patterns on a chart don't help a patient in a waiting room. So we became builders — turning research into technology platforms that put data to work: AMDHA for patients, ARHA for clinicians, and DPDP Verified compliance for our partners.",
+    body: "Patterns on a chart don't help a patient in a waiting room. So we became builders, turning research into technology platforms that put data to work: AMDHA for patients, ARHA for clinicians, and DPDP Verified compliance for our partners.",
   },
 ];
 

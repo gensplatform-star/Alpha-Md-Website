@@ -11,16 +11,16 @@ const FoundersTeam = dynamic(() => import("@/components/about/FoundersTeam"));
 const AboutCTA = dynamic(() => import("@/components/about/AboutCTA"));
 
 export const metadata: Metadata = {
-  title: "About Us — Our Story",
+  title: "About Us: Our Story",
   description:
     "Alpha MD was born from a shared vision to revolutionise healthcare through data, research, and human-centred innovation. Meet the founders and the team behind AMDHA, ARHA, and DPDP Verified.",
   alternates: {
     canonical: "/about",
   },
   openGraph: {
-    title: "About Alpha MD — Our Story",
+    title: "About Alpha MD: Our Story",
     description:
-      "From advisory work to building AMDHA, ARHA, and DPDP Verified — the story of Alpha MD's mission to make health data work safely for everyone.",
+      "From advisory work to building AMDHA, ARHA, and DPDP Verified: the story of Alpha MD's mission to make health data work safely for everyone.",
     url: "/about",
   },
 };

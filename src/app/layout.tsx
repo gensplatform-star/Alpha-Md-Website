@@ -20,7 +20,7 @@ const SITE_URL = "https://www.alphamd.com";
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
-    default: "Alpha MD — Patient Health Records & Clinical Workflow Software",
+    default: "Alpha MD | Patient Health Records & Clinical Workflow Software",
     template: "%s | Alpha MD",
   },
   description:
@@ -54,7 +54,7 @@ export const metadata: Metadata = {
     type: "website",
     url: SITE_URL,
     siteName: "Alpha MD",
-    title: "Alpha MD — Patient Health Records & Clinical Workflow Software",
+    title: "Alpha MD | Patient Health Records & Clinical Workflow Software",
     description:
       "Empowering patients with AMDHA, enabling clinicians with ARHA, and delivering DPDP-verified compliance for healthcare partners across India, UK, and USA.",
     images: [
@@ -62,14 +62,14 @@ export const metadata: Metadata = {
         url: `${SITE_URL}/logo.png`,
         width: 1200,
         height: 630,
-        alt: "Alpha MD — Empowering Patients, Enabling Clinicians",
+        alt: "Alpha MD: Empowering Patients, Enabling Clinicians",
       },
     ],
     locale: "en_US",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Alpha MD — Patient Health Records & Clinical Workflow Software",
+    title: "Alpha MD | Patient Health Records & Clinical Workflow Software",
     description:
       "Empowering patients with AMDHA, enabling clinicians with ARHA, and delivering DPDP-verified compliance for healthcare partners.",
     images: [`${SITE_URL}/logo.png`],

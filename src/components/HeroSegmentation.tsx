@@ -9,7 +9,7 @@ const AUDIENCES = [
   {
     id: "patients",
     title: "I'm a Patient",
-    description: "AMDHA gives you one secure place for your health records, appointments, and care history — no more navigating separate systems.",
+    description: "AMDHA gives you one secure place for your health records, appointments, and care history. No more navigating separate systems.",
     cta: "See How AMDHA Works",
     icon: User,
     iconBg: "bg-teal-50",

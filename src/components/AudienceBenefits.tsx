@@ -72,7 +72,7 @@ export default function AudienceBenefits() {
               Your Health Records, All in One Place
             </h2>
             <p className="text-lg text-[var(--foreground)]/70 mb-8 leading-relaxed">
-              AMDHA brings your health records, appointments, and care insights together in one secure place — no more hunting across different systems.
+              AMDHA brings your health records, appointments, and care insights together in one secure place. No more hunting across different systems.
             </p>
             <ul className="space-y-4 mb-10">
               {[

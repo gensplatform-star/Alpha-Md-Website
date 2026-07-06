@@ -28,7 +28,7 @@ const VALUES: { icon: LucideIcon; title: string; body: string }[] = [
   {
     icon: Lightbulb,
     title: "Always searching",
-    body: "New insights, better methods, sharper questions — innovation is a habit, not an event.",
+    body: "New insights, better methods, sharper questions. Innovation is a habit, not an event.",
   },
   {
     icon: Handshake,
@@ -38,7 +38,7 @@ const VALUES: { icon: LucideIcon; title: string; body: string }[] = [
   {
     icon: Zap,
     title: "Effective and efficient",
-    body: "Solutions that work in the real world — in clinics and homes, not just on paper.",
+    body: "Solutions that work in the real world, in clinics and homes, not just on paper.",
   },
 ];
 
@@ -108,12 +108,12 @@ export default function FoundersTeam() {
             </h2>
             <p className="text-lg text-[var(--foreground)]/70 leading-relaxed mb-6">
               We are economists, public health specialists, strategists, and
-              problem-solvers — a young team full of energy, enthusiasm, and
+              problem-solvers: a young team full of energy, enthusiasm, and
               fresh perspectives.
             </p>
             <p className="text-lg text-[var(--foreground)]/70 leading-relaxed">
               Different backgrounds mean we approach every problem from more
-              than one angle — and it shows in what we build.
+              than one angle, and it shows in what we build.
             </p>
           </FadeUp>
 
@@ -142,7 +142,7 @@ export default function FoundersTeam() {
           <div className="rounded-2xl overflow-hidden shadow-xl border border-black/5">
             <Image
               src="/team-grid.webp"
-              alt="Portrait grid of the Alpha MD team — economists, public health specialists, strategists, and problem-solvers"
+              alt="Portrait grid of the Alpha MD team: economists, public health specialists, strategists, and problem-solvers"
               width={1920}
               height={1080}
               className="w-full h-auto"
@@ -150,7 +150,7 @@ export default function FoundersTeam() {
             />
           </div>
           <p className="text-sm text-[var(--foreground)]/65 text-center mt-4">
-            The Alpha MD team — the people writing the next chapters.
+            The Alpha MD team: the people writing the next chapters.
           </p>
         </FadeUp>
       </section>

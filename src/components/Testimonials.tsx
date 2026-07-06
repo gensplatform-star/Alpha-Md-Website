@@ -14,7 +14,7 @@ const TESTIMONIALS = [
     startY: 48,   // enters from further below — left card is "furthest"
   },
   {
-    quote: "The ARHA integration dramatically cut the time my team spent on data entry. We use those hours on patients now — which is exactly where they belong.",
+    quote: "The ARHA integration dramatically cut the time my team spent on data entry. We use those hours on patients now, which is exactly where they belong.",
     name: "Dr. James O.",
     role: "General Practitioner, London",
     initials: "JO",

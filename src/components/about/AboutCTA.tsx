@@ -11,7 +11,7 @@ export default function AboutCTA() {
             Be part of the story
           </h2>
           <p className="text-lg text-[var(--foreground)]/70 leading-relaxed mb-10">
-            The next chapters are being written now — by the people who join
+            The next chapters are being written now, by the people who join
             us and the partners who build with us.
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">

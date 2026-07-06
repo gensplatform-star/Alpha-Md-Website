@@ -40,7 +40,7 @@ export default function AboutHero() {
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6, delay: 0.18, ease: [0.22, 1, 0.36, 1] }}
         >
-          Through data, research, and human-centred innovation — from the
+          Through data, research, and human-centred innovation, from the
           boardroom to the bedside. This is how Alpha MD came to be.
         </motion.p>
       </div>

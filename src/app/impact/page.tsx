@@ -5,6 +5,7 @@ import ImpactHero from "@/components/impact/ImpactHero";
 import Footer from "@/components/Footer";
 
 // Below-fold sections: code-split, still pre-rendered to static HTML
+const ImpactFilm = dynamic(() => import("@/components/impact/ImpactFilm"));
 const HealthSustainability = dynamic(() => import("@/components/impact/HealthSustainability"));
 const HeedIndia = dynamic(() => import("@/components/impact/HeedIndia"));
 const ImpactCTA = dynamic(() => import("@/components/impact/ImpactCTA"));
@@ -30,6 +31,7 @@ export default function ImpactPage() {
       <Header />
       <main id="main" className="flex-grow pt-20">
         <ImpactHero />
+        <ImpactFilm />
         <HealthSustainability />
         <HeedIndia />
         <ImpactCTA />

@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useRef } from "react";
+import Image from "next/image";
 import { useInView } from "framer-motion";
 import { ArrowUpRight } from "lucide-react";
 import { FadeUp } from "../ScrollAnimations";
@@ -54,9 +55,20 @@ export default function HeedIndia() {
       <div className="absolute inset-0 bg-[radial-gradient(ellipse_70%_55%_at_50%_50%,rgba(255,255,255,0.05),transparent)] pointer-events-none" />
       <div className="max-w-[1100px] mx-auto relative grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-20 items-center">
         <FadeUp delay={0.05} className="flex flex-col">
-          <span className="inline-block text-xs font-bold tracking-widest text-teal-200 uppercase mb-4 bg-white/10 px-3 py-1 rounded-full w-fit">
-            Our Non-Profit
-          </span>
+          <div className="flex items-center gap-4 mb-6">
+            <div className="w-20 h-20 bg-white rounded-2xl shadow-sm p-2 flex items-center justify-center flex-shrink-0">
+              <Image
+                src="/heed-india-logo.webp"
+                alt="HEED India logo"
+                width={64}
+                height={64}
+                className="w-full h-full object-contain"
+              />
+            </div>
+            <span className="inline-block text-xs font-bold tracking-widest text-teal-200 uppercase bg-white/10 px-3 py-1 rounded-full w-fit">
+              Our Non-Profit
+            </span>
+          </div>
           <h2 className="text-3xl md:text-4xl font-bold text-white mb-6">
             HEED India: impact where it is needed most
           </h2>

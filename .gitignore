@@ -44,3 +44,6 @@ next-env.d.ts
 __pycache__/
 *.pyc
 *.pyo
+
+# source media (optimized copies live in /public)
+/Media/

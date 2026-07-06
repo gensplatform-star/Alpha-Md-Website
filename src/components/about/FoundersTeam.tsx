@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import { Target, Lightbulb, Handshake, Zap, type LucideIcon } from "lucide-react";
 import { FadeUp, StaggerContainer, StaggerItem } from "../ScrollAnimations";
 
@@ -7,15 +8,13 @@ const FOUNDERS = [
   {
     name: "Jiggs Barasara",
     role: "Co-Founder",
-    initials: "JB",
-    gradient: "from-teal-400 to-teal-600",
+    photo: "/founder-jiggs.webp",
     linkedin: "https://www.linkedin.com/in/jiggs-barasara/",
   },
   {
     name: "Vijayalakshmi Balakrishnan",
     role: "Co-Founder",
-    initials: "VB",
-    gradient: "from-orange-400 to-orange-600",
+    photo: "/founder-vijaya.webp",
     linkedin: "https://www.linkedin.com/in/vijayalakshmibalakrishnanfounder/",
   },
 ];
@@ -71,12 +70,13 @@ export default function FoundersTeam() {
             {FOUNDERS.map((founder) => (
               <StaggerItem key={founder.name}>
                 <div className="flex items-center gap-5 p-6 bg-[var(--background)] rounded-2xl border border-black/5">
-                  <div
-                    className={`w-16 h-16 rounded-full bg-gradient-to-br ${founder.gradient} flex items-center justify-center text-lg font-bold text-white flex-shrink-0 shadow-sm`}
-                    aria-hidden="true"
-                  >
-                    {founder.initials}
-                  </div>
+                  <Image
+                    src={founder.photo}
+                    alt={`Portrait of ${founder.name}`}
+                    width={80}
+                    height={80}
+                    className="w-20 h-20 rounded-full flex-shrink-0 shadow-sm ring-1 ring-black/5 object-cover"
+                  />
                   <div className="min-w-0">
                     <p className="font-bold text-[var(--foreground)] leading-snug">
                       {founder.name}
@@ -136,6 +136,23 @@ export default function FoundersTeam() {
             })}
           </StaggerContainer>
         </div>
+
+        {/* The faces behind the work */}
+        <FadeUp className="max-w-[1100px] mx-auto mt-14 md:mt-20" delay={0.1}>
+          <div className="rounded-2xl overflow-hidden shadow-xl border border-black/5">
+            <Image
+              src="/team-grid.webp"
+              alt="Portrait grid of the Alpha MD team — economists, public health specialists, strategists, and problem-solvers"
+              width={1920}
+              height={1080}
+              className="w-full h-auto"
+              sizes="(max-width: 1100px) 100vw, 1100px"
+            />
+          </div>
+          <p className="text-sm text-[var(--foreground)]/65 text-center mt-4">
+            The Alpha MD team — the people writing the next chapters.
+          </p>
+        </FadeUp>
       </section>
     </>
   );

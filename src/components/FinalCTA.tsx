@@ -38,9 +38,9 @@ export default function FinalCTA() {
             <div className="flex flex-col items-center p-6 md:p-8 bg-teal-50 rounded-2xl border border-teal-100 h-full">
               <User className="w-10 h-10 text-[var(--primary)] mb-4" />
               <h3 className="text-xl font-bold text-[var(--primary)] mb-6">Patients</h3>
-              <button className="w-full py-3.5 bg-[var(--primary)] hover:bg-[var(--primary-dark)] text-white font-semibold rounded-xl transition-colors active:scale-95 outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-[var(--primary)] shadow-sm min-h-[44px]">
+              <a href="mailto:marketing@alphamd.com?subject=AMDHA%20Early%20Access" className="flex w-full items-center justify-center py-3.5 bg-[var(--primary)] hover:bg-[var(--primary-dark)] text-white font-semibold rounded-xl transition-colors active:scale-95 outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-[var(--primary)] shadow-sm min-h-[44px]">
                 Download AMDHA
-              </button>
+              </a>
             </div>
           </StaggerItem>
 
@@ -48,9 +48,9 @@ export default function FinalCTA() {
             <div className="flex flex-col items-center p-6 md:p-8 bg-blue-50 rounded-2xl border border-blue-100 h-full">
               <Stethoscope className="w-10 h-10 text-[var(--primary-dark)] mb-4" />
               <h3 className="text-xl font-bold text-[var(--primary-dark)] mb-6">Clinicians</h3>
-              <button className="w-full py-3.5 bg-[var(--foreground)] hover:bg-black text-white font-semibold rounded-xl transition-colors active:scale-95 outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-black shadow-sm min-h-[44px]">
+              <a href="mailto:marketing@alphamd.com?subject=ARHA%20Consultancy%20Call" className="flex w-full items-center justify-center py-3.5 bg-[var(--foreground)] hover:bg-black text-white font-semibold rounded-xl transition-colors active:scale-95 outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-black shadow-sm min-h-[44px]">
                 Book a Consultancy Call
-              </button>
+              </a>
             </div>
           </StaggerItem>
 
@@ -58,9 +58,9 @@ export default function FinalCTA() {
             <div className="flex flex-col items-center p-6 md:p-8 bg-orange-50 rounded-2xl border border-orange-100 h-full">
               <Building2 className="w-10 h-10 text-[var(--accent)] mb-4" />
               <h3 className="text-xl font-bold text-[var(--accent)] mb-6">Industry Partners</h3>
-              <button className="w-full py-3.5 bg-[var(--accent)] hover:bg-[var(--accent-dark)] text-white font-semibold rounded-xl transition-colors active:scale-95 outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-[var(--accent)] shadow-sm min-h-[44px]">
+              <a href="mailto:marketing@alphamd.com?subject=Enterprise%20Partnership%20Enquiry" className="flex w-full items-center justify-center py-3.5 bg-[var(--accent)] hover:bg-[var(--accent-dark)] text-white font-semibold rounded-xl transition-colors active:scale-95 outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-[var(--accent)] shadow-sm min-h-[44px]">
                 Talk to Our Enterprise Team
-              </button>
+              </a>
             </div>
           </StaggerItem>
         </StaggerContainer>

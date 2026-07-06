@@ -73,7 +73,7 @@ function PillarCard({
       <div className={`w-12 h-12 rounded-xl ${pillar.iconBg} flex items-center justify-center mb-5`}>
         <Icon className={`w-6 h-6 ${pillar.iconColor}`} />
       </div>
-      <p className="text-xs font-bold tracking-widest text-[var(--foreground)]/60 uppercase mb-1">
+      <p className="text-xs font-bold tracking-widest text-[var(--foreground)]/65 uppercase mb-1">
         {pillar.subtitle}
       </p>
       <h3 className="text-2xl font-bold text-[var(--foreground)] mb-3">
@@ -99,7 +99,7 @@ export default function Pillars() {
     <section className="py-20 md:py-44 px-4 sm:px-6 lg:px-8 bg-white">
       <div className="max-w-[1200px] mx-auto">
         <FadeUp className="text-center mb-12 md:mb-20" delay={0.1}>
-          <p className="text-xs font-bold tracking-widest text-[var(--foreground)]/40 uppercase mb-3">
+          <p className="text-xs font-bold tracking-widest text-[var(--foreground)]/65 uppercase mb-3">
             What We Offer
           </p>
           <h2 className="text-3xl md:text-4xl font-bold text-[var(--foreground)]">

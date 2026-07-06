@@ -69,9 +69,9 @@ export default function Footer() {
 
       {/* Sticky Mobile CTA */}
       <div className="fixed bottom-0 left-0 right-0 p-4 bg-white border-t border-black/10 shadow-[0_-4px_20px_rgba(0,0,0,0.05)] md:hidden z-40">
-        <button className="w-full py-3.5 bg-[var(--primary)] text-white font-semibold rounded-xl shadow-sm active:scale-95 transition-transform flex items-center justify-center">
+        <a href="mailto:marketing@alphamd.com?subject=Enquiry%20from%20alphamd.com" className="w-full py-3.5 bg-[var(--primary)] text-white font-semibold rounded-xl shadow-sm active:scale-95 transition-transform flex items-center justify-center">
           Get in Touch
-        </button>
+        </a>
       </div>
     </>
   );

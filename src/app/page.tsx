@@ -3,7 +3,6 @@ import Header from "@/components/Header";
 import HeroSegmentation from "@/components/HeroSegmentation";
 import StatsBar from "@/components/StatsBar";
 import AudienceBenefits from "@/components/AudienceBenefits";
-import SectionBridge from "@/components/SectionBridge";
 import Footer from "@/components/Footer";
 
 // Below-fold, animation-heavy components — code-split into separate JS chunks
@@ -17,14 +16,12 @@ export default function Home() {
   return (
     <>
       <Header />
-      <main className="flex-grow pt-20">
+      <main id="main" className="flex-grow pt-20">
         <HeroSegmentation />
         <MissionStatement />
-        <SectionBridge from="#0F4C5C" to="#ffffff" />
         <StatsBar />
         <Pillars />
         <AudienceBenefits />
-        <SectionBridge from="#0F4C5C" to="#F8F9FA" />
         <Testimonials />
         <FinalCTA />
       </main>

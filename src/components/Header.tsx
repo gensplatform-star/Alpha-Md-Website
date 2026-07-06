@@ -70,12 +70,12 @@ export default function Header() {
 
           {/* CTA & Mobile Toggle */}
           <div className="flex items-center gap-4">
-            <Link
-              href="#"
+            <a
+              href="mailto:marketing@alphamd.com?subject=Partnership%20Enquiry"
               className="hidden md:inline-flex items-center justify-center px-6 py-2.5 text-sm font-semibold text-white bg-[var(--accent)] hover:bg-[var(--accent-dark)] transition-colors rounded-xl shadow-sm outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-[var(--accent)] active:scale-95 animate-pulse-ring"
             >
               Partner with us
-            </Link>
+            </a>
             <button
               className="md:hidden p-3 text-[var(--foreground)] outline-none focus-visible:ring-2 focus-visible:ring-[var(--primary)] rounded-md"
               onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
@@ -109,12 +109,12 @@ export default function Header() {
               </Link>
             ))}
             <div className="pt-4 px-3">
-              <Link
-                href="#"
+              <a
+                href="mailto:marketing@alphamd.com?subject=Partnership%20Enquiry"
                 className="flex w-full items-center justify-center px-6 py-3 text-base font-semibold text-white bg-[var(--accent)] rounded-xl active:scale-95 transition-transform"
               >
                 Partner with us
-              </Link>
+              </a>
             </div>
           </motion.div>
         )}

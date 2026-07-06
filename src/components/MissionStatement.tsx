@@ -60,7 +60,7 @@ export default function MissionStatement() {
     return (
       <section className="py-36 md:py-52 px-4 sm:px-6 lg:px-8 bg-[var(--primary)] text-white">
         <div className="max-w-4xl mx-auto text-center">
-          <p className="text-xs font-bold tracking-widest text-white/30 uppercase mb-8">
+          <p className="text-xs font-bold tracking-widest text-white/60 uppercase mb-8">
             Our Mission
           </p>
           <h2 className="text-3xl md:text-4xl lg:text-5xl font-medium leading-snug">
@@ -89,7 +89,7 @@ export default function MissionStatement() {
         {/* Content */}
         <div className="max-w-4xl mx-auto text-center relative z-10">
           <motion.p
-            className="text-xs font-bold tracking-widest text-white/30 uppercase mb-10"
+            className="text-xs font-bold tracking-widest text-white/60 uppercase mb-10"
             style={{ opacity: labelOpacity }}
           >
             Our Mission

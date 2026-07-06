@@ -5,7 +5,6 @@ import Image from "next/image";
 import { CheckCircle2, ShieldCheck } from "lucide-react";
 import { motion, useScroll, useTransform, useReducedMotion } from "framer-motion";
 import { SectionReveal, FadeUp } from "./ScrollAnimations";
-import SectionBridge from "./SectionBridge";
 
 // ─── Parallax image ────────────────────────────────────────────────────────────
 // Oversizes the image by ±12% so the parallax y travel never exposes white edges.
@@ -87,20 +86,18 @@ export default function AudienceBenefits() {
                 </li>
               ))}
             </ul>
-            <button className="px-8 py-3.5 bg-[var(--accent)] hover:bg-[var(--accent-dark)] text-white font-semibold rounded-xl shadow-sm transition-colors active:scale-95 outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-[var(--accent)] min-h-[44px] w-fit">
+            <a href="mailto:marketing@alphamd.com?subject=AMDHA%20Early%20Access" className="inline-flex items-center px-8 py-3.5 bg-[var(--accent)] hover:bg-[var(--accent-dark)] text-white font-semibold rounded-xl shadow-sm transition-colors active:scale-95 outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-[var(--accent)] min-h-[44px] w-fit">
               Download AMDHA
-            </button>
+            </a>
           </FadeUp>
 
           <ParallaxImage
-            src="/patient_app_ui.png"
+            src="/patient_app_ui.webp"
             alt="AMDHA patient health app showing health records dashboard, vital stats, and upcoming appointments"
             sizes="(max-width: 1024px) 100vw, 50vw"
           />
         </div>
       </SectionReveal>
-
-      <SectionBridge from="#f0fdf4" to="#ffffff" height={64} />
 
       {/* Clinicians — slides in from the RIGHT */}
       <SectionReveal
@@ -110,7 +107,7 @@ export default function AudienceBenefits() {
       >
         <div id="clinicians" className="max-w-[1200px] mx-auto grid grid-cols-1 lg:grid-cols-2 gap-10 lg:gap-20 items-center scroll-mt-24">
           <ParallaxImage
-            src="/clinical_dashboard_ui.png"
+            src="/clinical_dashboard_ui.webp"
             alt="ARHA clinical workflow dashboard showing patient queue, appointment status, and analytics"
             sizes="(max-width: 1024px) 100vw, 50vw"
             className="order-2 lg:order-1"
@@ -137,14 +134,12 @@ export default function AudienceBenefits() {
                 </li>
               ))}
             </ul>
-            <button className="px-8 py-3.5 bg-[var(--primary)] hover:bg-[var(--primary-dark)] text-white font-semibold rounded-xl shadow-sm transition-colors active:scale-95 outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-[var(--primary)] min-h-[44px] w-fit">
+            <a href="mailto:marketing@alphamd.com?subject=ARHA%20Consultancy%20Call" className="inline-flex items-center px-8 py-3.5 bg-[var(--primary)] hover:bg-[var(--primary-dark)] text-white font-semibold rounded-xl shadow-sm transition-colors active:scale-95 outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-[var(--primary)] min-h-[44px] w-fit">
               Book a Consultancy Call
-            </button>
+            </a>
           </FadeUp>
         </div>
       </SectionReveal>
-
-      <SectionBridge from="#ffffff" to="#0F4C5C" />
 
       {/* Industry Partners — scaleUp (impactful, enterprise feel) */}
       <SectionReveal
@@ -180,13 +175,13 @@ export default function AudienceBenefits() {
               <span className="text-sm font-semibold text-white">DPDP Verified</span>
               <span className="text-xs text-teal-200 bg-teal-800/40 px-2 py-0.5 rounded-full">Data Protection Compliant</span>
             </div>
-            <button className="px-8 py-3.5 bg-[var(--accent)] hover:bg-[var(--accent-dark)] text-white font-semibold rounded-xl shadow-sm transition-colors active:scale-95 outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-white min-h-[44px] w-fit">
+            <a href="mailto:marketing@alphamd.com?subject=Enterprise%20Partnership%20Enquiry" className="inline-flex items-center px-8 py-3.5 bg-[var(--accent)] hover:bg-[var(--accent-dark)] text-white font-semibold rounded-xl shadow-sm transition-colors active:scale-95 outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-white min-h-[44px] w-fit">
               Talk to Our Enterprise Team
-            </button>
+            </a>
           </FadeUp>
 
           <ParallaxImage
-            src="/enterprise_architecture_ui.png"
+            src="/enterprise_architecture_ui.webp"
             alt="Enterprise data architecture diagram showing DPDP compliant data pipeline with encryption and analytics layers"
             sizes="(max-width: 1024px) 100vw, 50vw"
             className="shadow-2xl"

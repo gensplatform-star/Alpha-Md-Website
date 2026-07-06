@@ -73,7 +73,7 @@ function TestimonialCard({ t }: { t: (typeof TESTIMONIALS)[0] }) {
         </div>
         <div>
           <p className="font-semibold text-[var(--foreground)] text-sm">{t.name}</p>
-          <p className="text-xs text-[var(--foreground)]/50">{t.role}</p>
+          <p className="text-xs text-[var(--foreground)]/65">{t.role}</p>
         </div>
       </div>
     </motion.div>
